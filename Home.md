@@ -1,1 +1,1 @@
-Welcome to the docs_simulator wiki!
+Welcome to the wiki!
